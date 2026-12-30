@@ -237,9 +237,9 @@ type Load = C[[Open], A] | N
 type Save = C[[Open, S], N] | N
 
 
-def ignore(*_: A) -> A:
+def ignore(*_: A) -> N:
     """An empty function used to hide unused variable warnings."""
-    return _
+    return None
 
 
 ignore(

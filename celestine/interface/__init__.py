@@ -168,7 +168,7 @@ class Spot:
             )
             yield result
 
-    def __init__(self, view: Element) -> N:
+    def __init__(self, view: "Element") -> N:
         self.view = view
         self.length = len(self.view)
 

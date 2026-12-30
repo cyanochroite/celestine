@@ -5,6 +5,7 @@ import enum
 from celestine import bank
 from celestine.interface import Abstract as Abstract_
 from celestine.interface import Element as Element_
+from celestine.interface import Object
 from celestine.interface import Window as Window_
 from celestine.literal import LATIN_SMALL_LETTER_R
 from celestine.package import (
